@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quick Access - Enterprise DS</title>
+    <meta charset="UTF-8">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background: #2c3e50; 
+            color: white; 
+            margin: 0; 
+            padding: 20px; 
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 40px; 
+        }
+        .quick-links { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 20px; 
+        }
+        .link-card { 
+            background: #34495e; 
+            padding: 30px; 
+            border-radius: 15px; 
+            text-align: center; 
+            transition: all 0.3s ease; 
+        }
+        .link-card:hover { 
+            background: #4a6741; 
+            transform: translateY(-5px); 
+        }
+        .link-card a { 
+            color: white; 
+            text-decoration: none; 
+            font-size: 1.2em; 
+            font-weight: bold; 
+        }
+        .link-icon { 
+            font-size: 3em; 
+            margin-bottom: 15px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Quick Access Menu</h1>
+            <p>Enterprise Data Science Platform</p>
+        </div>
+        
+        <div class="quick-links">
+            <div class="link-card">
+                <div class="link-icon">🏠</div>
+                <a href="enterprise_platform.html">Main Platform</a>
+            </div>
+            <div class="link-card">
+                <div class="link-icon">📊</div>
+                <a href="index.html">Analytics Dashboard</a>
+            </div>
+            <div class="link-card">
+                <div class="link-icon">⚡</div>
+                <a href="real_time_dashboard.html">Real-time Monitor</a>
+            </div>
+            <div class="link-card">
+                <div class="link-icon">📋</div>
+                <a href="enterprise_reports.html">Reports Portal</a>
+            </div>
+            <div class="link-card">
+                <div class="link-icon">🤖</div>
+                <a href="../ai_models/">AI Models</a>
+            </div>
+            <div class="link-card">
+                <div class="link-icon">📈</div>
+                <a href="../plots/">Visualizations</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
